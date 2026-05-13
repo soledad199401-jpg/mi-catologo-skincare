@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Beauty | Lila Edition</title>
+    <style>
+        /* PALETA DE COLORES LILA PASTEL */
+        :root {
+            --fondo-lila: #f5f0ff;      /* Lila casi blanco para el fondo */
+            --lila-medio: #dcd0ff;      /* Lavanda suave para detalles */
+            --lila-fuerte: #a389f4;     /* Lila vibrante para botones */
+            --texto: #4a4a6a;           /* Gris azulado oscuro para lectura */
+            --blanco: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--fondo-lila); /* FONDO LILA PASTEL */
+            color: var(--texto);
+        }
+
+        header {
+            background-color: var(--blanco);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--lila-medio);
+        }
+
+        header h1 {
+            margin: 0;
+            color: var(--lila-fuerte);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-size: 1.8rem;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-style: italic;
+            opacity: 0.8;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .catalog {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: var(--blanco);
+            border-radius: 25px; /* Bordes más redondeados para suavidad */
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(163, 137, 244, 0.1); /* Sombra con tinte lila */
+            transition: transform 0.3s ease;
+            text-align: center;
+            border: 1px solid var(--lila-medio);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 280px;
+            background-color: #fcfaff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 25px;
+        }
+
+        .product-card h3 {
+            margin: 0 0 10px;
+            color: var(--texto);
+            font-size: 1.2rem;
+        }
+
+        .price {
+            display: block;
+            margin-bottom: 20px;
+            font-weight: bold;
+            color: var(--lila-fuerte);
+            font-size: 1.4rem;
+        }
+
+        .btn-whatsapp {
+            background-color: var(--lila-fuerte);
+            color: white;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            transition: background 0.3s;
+            box-shadow: 0 4px 15px rgba(163, 137, 244, 0.3);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #8a6cf0;
+            box-shadow: 0 6px 20px rgba(163, 137, 244, 0.5);
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: var(--blanco);
+            margin-top: 50px;
+            border-top: 1px solid var(--lila-medio);
+            color: var(--lila-fuerte);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Piel de Seda</h1>
+        <p>Tu rutina de cuidado en casa.</p>
+    </header>
+
+    <div class="container">
+        <div class="catalog">
+            
+            <!-- Producto 1 -->
+            <div class="product-card">
+                <img src="colageno labios.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarilla de Colageno para Labios</h3>
+                <p>Hidratación profunda con colageno.</p>
+                <span class="price">$2.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="product-card">
+                <img src="502019.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Sérum Facial Niacinamida</h3>
+                <p>Todo lo que necesitas para un acabado natural y radiante.</p>
+                <span class="price">$35.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+
+            <!-- Producto 3 -->
+            <div class="product-card">
+                <img src="colageno.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Tonico Facial de Colageno</h3>
+                <p>Equilibrio y preparacion de la piel, con un plus de hidratación y nutrición.</p>
+                <span class="price">$13.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="product-card">
+                <img src="rose.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Tonico Facial de Rosas</h3>
+                <p>Equilibrio y preparacion de la piel, con un plus de hidratación y alivio.</p>
+                <span class="price">$13.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 5 -->
+            <div class="product-card">
+                <img src="febble colageno.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Crema Facial de Colageno</h3>
+                <p>Reparación y Nutrición.</p>
+                <span class="price">$22.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 6 -->
+            <div class="product-card">
+                <img src="muñequeras animadas.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Muñequeras Animadas</h3>
+                <p>Diversion para tu Spa en Casa.</p>
+                <span class="price">$8.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 7 -->
+            <div class="product-card">
+                <img src="vinchas.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Vinchas de Toalla</h3>
+                <p>Diseñada para Facilitar tu Rutina de Skincare o Maquillaje.</p>
+                <span class="price">$4.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 8 -->
+            <div class="product-card">
+                <img src="perfiladores.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Set de Perfiladores</h3>
+                <p>Diseño de cejas, Depilación facial y Exfoliación suave.</p>
+                <span class="price">$1.300</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 9 -->
+            <div class="product-card">
+                <img src="energy beauty bar.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Masajeador Facial</h3>
+                <p>Mejora la apariencia de la piel mediante microvibraciones.</p>
+                <span class="price">$24.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 10 -->
+            <div class="product-card">
+                <img src="parches.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Parches con Niacinamida</h3>
+                <p>Parches para manchas/granitos con Niacinamida.</p>
+                <span class="price">$5.500</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 11 -->
+            <div class="product-card">
+                <img src="tiras para la nariz.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Tiras nasales para puntos negros</h3>
+                <p>elimina puntos negros, controla el exceso de grasa y reduce los poros (precio por sobre).</p>
+                <span class="price">$1.100</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 12 -->
+            <div class="product-card">
+                <img src="esponja facial.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Esponja Facial</h3>
+                <p>Limpieza profunda, exfoliación suave y remoción de mascarillas.</p>
+                <span class="price">$3.500</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 13 -->
+            <div class="product-card">
+                <img src="mascarilla vegana.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarilla reafirmante mely</h3>
+                <p>Formula vegana, hidrata, reafirma y mejora la piel con acné.</p>
+                <span class="price">$4.300</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 14 -->
+            <div class="product-card">
+                <img src="mascarilla colageno mely.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarilla de colageno mely</h3>
+                <p>Extractos de colageno y algas marinas.</p>
+                <span class="price">$4.500</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 15 -->
+            <div class="product-card">
+                <img src="mascarilla cafe.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarilla de café mely</h3>
+                <p>Anti-hinchazon, exfoliacion suave y humectante.</p>
+                <span class="price">$4.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 16 -->
+            <div class="product-card">
+                <img src="mascarilla miel.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarilla de miel Ruby Rose</h3>
+                <p>Hidrata y Nutre.</p>
+                <span class="price">$4.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 17 -->
+            <div class="product-card">
+                <img src="mascarilla anana.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarilla de ananá Ruby Rose</h3>
+                <p>Hidratación natural.</p>
+                <span class="price">$4.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 18 -->
+            <div class="product-card">
+                <img src="mascarilla bamboo.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarilla de bamboo Ruby Rose</h3>
+                <p>Cura e Hidrata.</p>
+                <span class="price">$5.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 19 -->
+            <div class="product-card">
+                <img src="mascarilla colageno.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarilla de colageno USHAS</h3>
+                <p>Hodratante, Reafirmante y Rejuvenecedora.</p>
+                <span class="price">$5.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 20 -->
+            <div class="product-card">
+                <img src="mascarilla osmanthus.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarilla Paris Night de Osmanthus</h3>
+                <p>Hidrata, suaviza, antiage y antioxidante.</p>
+                <span class="price">$5.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 21 -->
+            <div class="product-card">
+                <img src="mascarilla camellia.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarilla Paris Night de Camellia</h3>
+                <p>Hidratante, protectora y exfoliante.</p>
+                <span class="price">$5.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 22 -->
+            <div class="product-card">
+                <img src="mascarilla rosa.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarilla Paris Night de Rosas</h3>
+                <p>Hidrata, suaviza, antiage y antioxidante.</p>
+                <span class="price">$5.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 23 -->
+            <div class="product-card">
+                <img src="serum antiage.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Serum Antiage con Colageno</h3>
+                <p>Hidrata y suaviza, aportando firmeza y elasticidad.</p>
+                <span class="price">$35.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 24 -->
+            <div class="product-card">
+                <img src="serum febble.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Serum Esencia Nutritiva </h3>
+                <p>Nutrición profunda que aporta luminosidad y brillo.</p>
+                <span class="price">$30.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 25 -->
+            <div class="product-card">
+                <img src="serum 4 en 1.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Serum 4 en 1 con vitamina C</h3>
+                <p>Aporta proteccion, hidratación profunda y un efecto antioxidante.</p>
+                <span class="price">$8.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 26 -->
+            <div class="product-card">
+                <img src="serum ushas.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Serum Colageno USHAS</h3>
+                <p>Hidratacion profunda, renovacion celular y un plus de firmeza.</p>
+                <span class="price">$20.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 27 -->
+            <div class="product-card">
+                <img src="serum ruby rose.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Serum Ruby Rose Wow Fix</h3>
+                <p>Hidratante, fijador en aceite y prebase de maquillaje.</p>
+                <span class="price">$25.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 28 -->
+            <div class="product-card">
+                <img src="febble micro.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Serum Facial Micro-Óleo Nutritivo</h3>
+                <p>Una formula ligera que aporta luminosidad, nutrición e hidratación con un plus como primer.</p>
+                <span class="price">$30.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 29 -->
+            <div class="product-card">
+                <img src="serum pestañas.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Serum cejas y pestañas</h3>
+                <p>Aceites esenciales con oro de 24K, diseñado para la nutrición, hidratación y reparación de cejas y pestañas.</p>
+                <span class="price">$10.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 30 -->
+            <div class="product-card">
+                <img src="karite rose.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Serum Karité contorno de ojos</h3>
+                <p>Reduce ojeras, desinflama bolsas, disminuye líneas de expresión e hidrata.</p>
+                <span class="price">$10.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 31 -->
+            <div class="product-card">
+                <img src="febble hialuronico.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarilla facial hidratante de tratamiento nocturno</h3>
+                <p>Hidratación profunda, nutrición y suavidad con efecto reparados.</p>
+                <span class="price">$22.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 32 -->
+            <div class="product-card">
+                <img src="crema glow.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Crema facial Glow Essence con Niacinamida</h3>
+                <p>Mejora el tono, aporta luminosidad, minimiza la apariencia de los por y hidrata profundamente.</p>
+                <span class="price">$25.000</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+            <!-- Producto 33 -->
+            <div class="product-card">
+                <img src="mascarillas animadas.jpg" style="width:100%; height:250px; object-fit:cover;">
+                <h3>Mascarillas Animadas</h3>
+                <p>Diversion para tu Spa en Casa.</p>
+                <span class="price">$2.200</span>
+                <a href="https://wa.me/5492964698954" class="btn-whatsapp">Consultar por WhatsApp</a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Belleza & Estilo - Hecho con amor</p>
+    </footer>
+
+</body>
+</html>
